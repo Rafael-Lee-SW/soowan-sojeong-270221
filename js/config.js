@@ -67,9 +67,13 @@ window.WEDDING = {
   accounts: {
     groom: [
       { holder: "이수완", bank: "신한은행", number: "110-456-774554" },
+      { holder: "이상군", bank: "농협", number: "302-8988-5227-81" },
+      { holder: "김옥경", bank: "국민은행", number: "130-21-0123-284" },
     ],
     bride: [
-      // { holder: "이소정", bank: "신한은행", number: "000-000-000000" },
+      { holder: "이소정", bank: "농협", number: "302-0670-5919-11" },
+      { holder: "이명호", bank: "농협", number: "307044-56-017750" },
+      { holder: "김지영", bank: "농협", number: "307046-52-035201" },
     ],
   },
 
